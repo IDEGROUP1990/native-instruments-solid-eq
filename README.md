@@ -71,3 +71,4 @@ The parameter list and IDs are preserved in the 64-bit builds, so automated lane
 Native Instruments and Solid Eq are trademarks of Native Instruments GmbH. This page is an independent release notes summary and is not affiliated with or endorsed by the vendor. Plugin behavior and feature availability may differ between host applications.
 
 <!-- m:ea44af0bb1 -->
+
